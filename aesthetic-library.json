@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "assets": [
+    {
+      "preview": "previews/ink.png",
+      "name": "水墨国风 · 墨韵",
+      "kind": "style",
+      "prompt": "水墨画风，宣纸底，墨色浓淡枯润，留白呼吸感，远山淡影，飞白笔触",
+      "description": "GitHub 同步测试资产：水墨画风",
+      "negativePrompt": "高饱和，霓虹，3D渲染",
+      "tags": [
+        "测试",
+        "水墨",
+        "国风"
+      ]
+    },
+    {
+      "preview": "previews/celadon.png",
+      "name": "青瓷月白",
+      "kind": "theme",
+      "prompt": "主色 月白 #E8F0EA 与青瓷青 #9FB8AD，点缀 黛蓝 #2C4A52，留白充足，细线分隔",
+      "description": "GitHub 同步测试主题：青瓷与月白配色",
+      "tags": [
+        "测试",
+        "配色",
+        "青瓷"
+      ]
+    }
+  ]
+}
